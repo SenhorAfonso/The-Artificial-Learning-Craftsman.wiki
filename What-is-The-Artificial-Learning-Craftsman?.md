@@ -14,7 +14,7 @@
 > This is a quote
 this still is a quote?
 
-> This is a quote <br>
+> This is a quote  
 > This is how i make a multi-line quote?
 
 
