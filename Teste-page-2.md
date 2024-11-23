@@ -1,1 +1,1 @@
-[Go back](https://github.com/SenhorAfonso/The-Artificial-Learning-Craftsman/wiki/Teste-page-2)
+[Go back](https://github.com/SenhorAfonso/The-Artificial-Learning-Craftsman/wiki/Teste-page)
